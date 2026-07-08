@@ -20,3 +20,15 @@ pip install -r requirements.txt
 ## Запуск
 
 python krugi.py
+
+### Главное меню
+
+<img width="433" height="344" alt="Picture1" src="https://github.com/user-attachments/assets/7bc708c7-72ca-415a-b2e8-3d710b1e3699" />
+
+### Стадия игры
+
+<img width="496" height="407" alt="Picture2" src="https://github.com/user-attachments/assets/b2402d74-0b54-4d06-85a1-5ee20f40550e" />
+
+### Гейм-овер
+
+<img width="624" height="504" alt="Picture3" src="https://github.com/user-attachments/assets/81967c23-a15e-4760-9109-5737a3fa93d7" />
